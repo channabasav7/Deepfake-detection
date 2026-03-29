@@ -21,4 +21,8 @@ async def root():
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    print("\n🚀 Deepfake Detection API Starting...")
+    print("📍 Access the API at: http://localhost:8000")
+    print("📊 API Docs: http://localhost:8000/docs")
+    print("⚙️  ReDoc: http://localhost:8000/redoc\n")
+    uvicorn.run(app, host="127.0.0.1", port=8000)
